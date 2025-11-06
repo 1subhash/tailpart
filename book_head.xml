@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="book_head.xsl"?>
+
+<book_head>
+    <series_title>SCIENCES</series_title>
+    <discipline>Geoscience</discipline>
+    <field_director>Yves Lagabrielle</field_director>
+    <subject_head>Sylvie Leroy</subject_head>
+
+    <main_title>GEOSCIENCE </main_title>
+    <subtitle>Definition and Methodology</subtitle>
+    <coordinator>Gwenn Peron-Pinvidic</coordinator>
+
+    <publication>
+        <first_published>2022</first_published>
+        <publishers>
+            <publisher>
+                <name>ISTE Ltd</name>
+                <address>27-37 St George’s Road, London SW19 4EU, UK</address>
+                <website>https://www.iste.co.uk</website>
+            </publisher>
+            <publisher>
+                <name>John Wiley &amp; Sons, Inc.</name>
+                <address>111 River Street, Hoboken, NJ 07030, USA</address>
+                <website>https://www.wiley.com</website>
+            </publisher>
+        </publishers>
+        <copyright>© ISTE Ltd 2022</copyright>
+        <isbn>978-1-78945-061-3</isbn>
+        <library_info>
+            <lccn>2021950855</lccn>
+            <british_library>CIP record available from the British Library</british_library>
+        </library_info>
+    </publication>
+
+    <legal_note>
+        <download_info>Downloaded from https://onlinelibrary.wiley.com/doi/ by Elsevier Bv, Wiley Online Library on [02/02/2025].</download_info>
+        <terms>See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) for rules of use. OA articles are governed by the applicable Creative Commons License.</terms>
+        <rights>The rights of Gwenn Peron-Pinvidic to be identified as the author of this work have been asserted in accordance with the Copyright, Designs and Patents Act 1988.</rights>
+    </legal_note>
+
+    <erc_codes>
+        <code id="PE10">Earth System Science</code>
+        <code id="PE10_5">Geology, tectonics, volcanology</code>
+        <code id="PE10_7">Physics of Earth’s interior, seismology, volcanology</code>
+        <code id="PE10_11">Geochemistry, crystal chemistry, isotope geochemistry, thermodynamics</code>
+        <code id="PE10_12">Sedimentology, soil science, palaeontology, Earth evolution</code>
+    </erc_codes>
+</book_head>
